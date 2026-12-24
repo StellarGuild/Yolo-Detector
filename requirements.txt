@@ -1,0 +1,3 @@
+ultralytics==8.4.253
+cv2-enumerate-cameras==1.3.3
+lap>=0.5.12
